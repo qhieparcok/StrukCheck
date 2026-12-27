@@ -1,0 +1,5 @@
+Pillow>=10
+# optional, only for --transformers backend:
+# transformers>=5.9
+# torch>=2.4
+# torchvision
